@@ -1,0 +1,8 @@
+streamlit>=1.22
+numpy
+pandas
+scipy
+plotly
+python-docx
+pint
+pytest
